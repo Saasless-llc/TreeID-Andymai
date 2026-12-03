@@ -9,7 +9,7 @@ A web app that identifies a tree species from photos of leaves/needles, bark, fl
 ```
 npm install
 npm run build     # builds dist/ and dist/sw.js (service worker)
-npm test          # 51 tests
+npm test          # 55 tests
 npm start         # serves dist/ at http://127.0.0.1:4173 (run build first)
 npm run dev       # Vite dev server
 npm run typecheck

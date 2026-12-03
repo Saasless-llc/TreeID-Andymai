@@ -26,8 +26,13 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
   if (req.mode === 'navigate') {
+    // Serve the page that was asked for (home, manual.html, ...), not always the home page.
+    // Only fall back to the home page when the network is down and the page is not cached.
     event.respondWith(
-      caches.match(scope).then((cached) => cached || fetch(req).catch(() => caches.match(new URL('index.html', scope).href))),
+      caches
+        .match(req, { ignoreSearch: true })
+        .then((cached) => cached || fetch(req))
+        .catch(() => caches.match(scope).then((home) => home || caches.match(new URL('index.html', scope).href))),
     );
     return;
   }
