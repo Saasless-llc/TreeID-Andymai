@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tree ID user manual</title>
+<style>
+:root{color-scheme:light}
+body{margin:0 auto;max-width:44rem;padding:1rem;background:#fff;color:#1a1a1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.5}
+h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem}h3{font-size:1rem}
+a{color:#0b57d0}a:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.notice{border:2px solid #1a1a1a;padding:.75rem 1rem;margin:1rem 0}
+code{background:#f2f2f2;padding:0 .25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><p><a href="./">&larr; Back to Tree ID</a></p></header>
+<main id="main">
+<h1>Tree ID user manual</h1>
+<p>Tree ID suggests a tree species from photos of its leaves or needles, bark, flowers, and fruit, seeds or cones, and lets you save each identification as a record with its location.</p>
+
+<div class="notice" role="note">
+<p><strong>Important: this version is a working prototype. It cannot identify a real tree yet.</strong> Its image library is 32 generated placeholder images ("Synthetic species A to D"), not photographs of real trees. Any species name and confidence it shows is a demonstration, not an identification. Please do not rely on it to name a real tree, and never use it to decide whether anything is safe to eat or touch.</p>
+</div>
+
+<h2>Contents</h2>
+<ol>
+<li><a href="#identify">Identify a tree</a></li>
+<li><a href="#results">Read the results</a></li>
+<li><a href="#records">Save and keep records</a></li>
+<li><a href="#offline">Offline use and installing</a></li>
+<li><a href="#privacy">Your data and privacy</a></li>
+<li><a href="#limitations">Current limitations</a></li>
+<li><a href="#help">If something goes wrong</a></li>
+</ol>
+
+<h2 id="identify">1. Identify a tree</h2>
+<ol>
+<li>Open the <strong>Identify</strong> screen. You will see four cards: leaves or needles, bark, flowers, and fruit, seeds or cones.</li>
+<li>Choose a card for a feature you can see. You can photograph any combination of the four. One is enough, and more usually helps.</li>
+<li>The camera opens with a viewfinder. Allow camera access when your browser asks, point at the feature and press <strong>Capture</strong>.</li>
+<li>If the camera is blocked, missing or in use, the app says so and offers <strong>Choose or take a photo</strong> instead, which lets you pick a picture from your device.</li>
+<li>When a photo is captured, identification runs and the results appear. The photo is shown on the card for that feature.</li>
+</ol>
+
+<h2 id="results">2. Read the results</h2>
+<ul>
+<li>The top of the Results screen shows small versions of your photos.</li>
+<li>Below them is the most likely species with an overall confidence, then a match confidence for each feature you photographed, for example "Most likely species: Bay Laurel. Overall confidence: 81%", "Match on bark: 66%" and "Match on leaves: 96%".</li>
+<li>To improve a result, use <strong>Add or retake a photo</strong>. Each new photo runs identification again and updates the scores.</li>
+<li>A confidence figure is how closely your photo resembles images in the app's library. It is not the chance that the answer is right. With the current placeholder library it says nothing about real trees.</li>
+</ul>
+
+<h2 id="records">3. Save and keep records</h2>
+<ol>
+<li>On the Results screen, add notes if you want, and optionally add more pictures.</li>
+<li>Press <strong>Save record</strong>. The app records the result and your location. If you deny location access, or it is not available, the record is still saved with no location, and a note tells you so.</li>
+<li>Open the <strong>Records</strong> screen to see saved records. You can edit a saved record's notes.</li>
+<li>Press <strong>Start a new tree</strong> to begin again.</li>
+</ol>
+<p>Records are kept only in this browser on this device. There are no accounts, no sync and no export, and there is no map of your records.</p>
+
+<h2 id="offline">4. Offline use and installing</h2>
+<ul>
+<li>After the app has loaded once, it is built to work without a connection. It saves its pages and library to your device, and identification runs on the device with no server.</li>
+<li>You can add it to your home screen from your browser's menu (often "Install app" or "Add to Home Screen").</li>
+<li><strong>This has not been proven on real browsers yet</strong> (see the limitations below). If you rely on it offline, open the app once while connected and test it with your connection off before you go out.</li>
+<li>The camera and location work only on secure pages (https, or localhost on your own computer).</li>
+</ul>
+
+<h2 id="privacy">5. Your data and privacy</h2>
+<ul>
+<li>Your photos, notes and locations stay on your device. The app does not send them anywhere, and it has no account.</li>
+<li>Clearing this site's data in your browser, or using a private window, deletes your records. There is no backup.</li>
+<li>The app asks your browser for camera and location access. You can refuse either and still use the app, as described above.</li>
+</ul>
+
+<h2 id="limitations">6. Current limitations</h2>
+<p>These are the known limits of this version, stated plainly.</p>
+
+<h3>Identification</h3>
+<ul>
+<li><strong>The library is placeholder data.</strong> It holds 32 generated images, not real trees. The app cannot identify a real tree until a real, properly licensed and labelled image library is added.</li>
+<li><strong>Accuracy has not been shown.</strong> The goal of getting the top-ranked species right at least 80% of the time has not been met or measured on real trees. The internal test score on placeholder data (40 of 40) says nothing about real trees.</li>
+<li><strong>The matcher is simple.</strong> It compares colour and edge patterns with the library and picks the nearest. It is not a trained tree-recognition model, so even with a real library it would be weak on lighting, angle, season and similar species. A better model can be added later.</li>
+<li>It knows only the species in its library, and it will always name one even when none fits well.</li>
+</ul>
+
+<h3>Not yet checked on real devices</h3>
+<ul>
+<li><strong>Offline use and installing</strong> were built but not seen working. The test browser would not register the offline worker.</li>
+<li><strong>The live camera viewfinder</strong> was not tried. Only the "choose or take a photo" fallback was walked through.</li>
+<li><strong>A successful location fix</strong> was not tried, only the case where location is denied.</li>
+<li><strong>Phones and tablets</strong> were not tried. The layout is designed to adapt, but it has not been checked on real ones.</li>
+<li><strong>Screen readers and accessibility:</strong> the app is built with labels, landmarks, focus handling and large controls, aiming at WCAG 2.2 AA, but no screen-reader test or accessibility audit has been run.</li>
+<li>Browsers differ. Chrome, Safari, Firefox and Edge have not each been tested, and Safari on iPhone and iPad often limits camera, location and offline storage.</li>
+</ul>
+
+<h3>Records</h3>
+<ul>
+<li>Extra pictures can be added only before you save. A saved record's notes can be edited, but its pictures cannot be added to or changed.</li>
+<li>Records live only in this browser. No sync, no accounts, no export, no maps, and no sharing.</li>
+<li>If a record's location was denied or unavailable, it has none.</li>
+</ul>
+
+<h3>Not included</h3>
+<ul>
+<li>No species field guide or encyclopedia.</li>
+<li>No Android or iOS app. This is a web app only.</li>
+</ul>
+
+<h2 id="help">7. If something goes wrong</h2>
+<ul>
+<li><strong>The camera does not open:</strong> allow camera access for this site in your browser, close other apps that use the camera, and make sure the page is secure. Otherwise use <strong>Choose or take a photo</strong>.</li>
+<li><strong>No location on a record:</strong> allow location for this site and make sure your device's location is on. You can still save without it.</li>
+<li><strong>The app is out of date after an update:</strong> close every tab of the app and open it again while connected.</li>
+<li><strong>Records disappeared:</strong> site data was probably cleared. Records cannot be recovered.</li>
+</ul>
+<p><a href="./">&larr; Back to Tree ID</a></p>
+</main>
+</body>
+</html>

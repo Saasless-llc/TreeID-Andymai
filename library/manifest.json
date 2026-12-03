@@ -1,0 +1,293 @@
+{
+  "note": "Entries marked synthetic are procedurally generated placeholders. They do not depict real trees and cannot identify them. Replace them with licensed photos using npm run add-to-library.",
+  "entries": [
+    {
+      "species": "Synthetic species A",
+      "feature": "leaves",
+      "file": "synthetic/a/leaves-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "leaves",
+      "file": "synthetic/a/leaves-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "bark",
+      "file": "synthetic/a/bark-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "bark",
+      "file": "synthetic/a/bark-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "flowers",
+      "file": "synthetic/a/flowers-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "flowers",
+      "file": "synthetic/a/flowers-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "fruit",
+      "file": "synthetic/a/fruit-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species A",
+      "feature": "fruit",
+      "file": "synthetic/a/fruit-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "leaves",
+      "file": "synthetic/b/leaves-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "leaves",
+      "file": "synthetic/b/leaves-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "bark",
+      "file": "synthetic/b/bark-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "bark",
+      "file": "synthetic/b/bark-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "flowers",
+      "file": "synthetic/b/flowers-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "flowers",
+      "file": "synthetic/b/flowers-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "fruit",
+      "file": "synthetic/b/fruit-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species B",
+      "feature": "fruit",
+      "file": "synthetic/b/fruit-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "leaves",
+      "file": "synthetic/c/leaves-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "leaves",
+      "file": "synthetic/c/leaves-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "bark",
+      "file": "synthetic/c/bark-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "bark",
+      "file": "synthetic/c/bark-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "flowers",
+      "file": "synthetic/c/flowers-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "flowers",
+      "file": "synthetic/c/flowers-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "fruit",
+      "file": "synthetic/c/fruit-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species C",
+      "feature": "fruit",
+      "file": "synthetic/c/fruit-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "leaves",
+      "file": "synthetic/d/leaves-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "leaves",
+      "file": "synthetic/d/leaves-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "bark",
+      "file": "synthetic/d/bark-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "bark",
+      "file": "synthetic/d/bark-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "flowers",
+      "file": "synthetic/d/flowers-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "flowers",
+      "file": "synthetic/d/flowers-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "fruit",
+      "file": "synthetic/d/fruit-1.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    },
+    {
+      "species": "Synthetic species D",
+      "feature": "fruit",
+      "file": "synthetic/d/fruit-2.png",
+      "author": "Tree ID project (procedurally generated)",
+      "license": "CC0-1.0",
+      "sourceUrl": "scripts/generate-seed.mjs",
+      "synthetic": true
+    }
+  ]
+}
