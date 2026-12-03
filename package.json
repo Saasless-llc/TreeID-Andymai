@@ -1,0 +1,26 @@
+{
+  "name": "tree-id",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline web app that suggests a tree species from photos of its leaves, bark, flowers and fruit.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "eval": "node scripts/eval.mjs",
+    "add-to-library": "node scripts/add-to-library.mjs",
+    "generate-seed": "node scripts/generate-seed.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.8",
+    "typescript": "~5.9.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

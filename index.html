@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Suggests a tree species from photos of its leaves, bark, flowers and fruit. Works offline." />
+    <title>Tree ID</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <h1>Tree ID</h1>
+      <nav aria-label="Main">
+        <ul>
+          <li><button type="button" data-nav="capture">Identify</button></li>
+          <li><button type="button" data-nav="records">Records</button></li>
+          <li><button type="button" data-nav="credits">Credits</button></li>
+          <li><a class="nav-link" href="./manual.html">Manual</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="screen-capture" aria-labelledby="h-capture">
+        <h2 id="h-capture" tabindex="-1">Photograph the tree</h2>
+        <p role="note"><strong>Prototype:</strong> it uses placeholder images, so it cannot identify real trees yet. <a href="./manual.html">Read the manual</a>.</p>
+        <p>Choose a feature to photograph. Any combination works.</p>
+        <ul class="cards" id="cards"></ul>
+        <p><button type="button" id="to-results" hidden>Show results</button></p>
+      </section>
+
+      <section id="screen-camera" aria-labelledby="h-camera" hidden>
+        <h2 id="h-camera" tabindex="-1">Camera</h2>
+        <video id="viewfinder" playsinline muted autoplay aria-label="Camera viewfinder"></video>
+        <p id="camera-message" role="alert" hidden></p>
+        <p id="camera-fallback" hidden>
+          <label for="file-input">Choose or take a photo</label>
+          <input type="file" id="file-input" accept="image/*" capture="environment" />
+        </p>
+        <p class="actions">
+          <button type="button" id="capture-btn" disabled>Capture</button>
+          <button type="button" id="camera-cancel">Cancel</button>
+        </p>
+      </section>
+
+      <section id="screen-results" aria-labelledby="h-results" hidden>
+        <h2 id="h-results" tabindex="-1">Results</h2>
+        <ul class="thumbs" id="thumbs"></ul>
+        <div id="result" aria-live="polite" aria-atomic="true"></div>
+        <p><button type="button" id="add-photo">Add or retake a photo</button></p>
+        <form id="save-form">
+          <p>
+            <label for="notes">Notes</label>
+            <textarea id="notes" rows="3"></textarea>
+          </p>
+          <p>
+            <label for="extra">Additional pictures</label>
+            <input type="file" id="extra" accept="image/*" capture="environment" multiple />
+          </p>
+          <ul class="thumbs" id="extra-preview"></ul>
+          <p><button type="submit" id="save">Save record</button></p>
+          <div id="save-status" role="status"></div>
+          <p><button type="button" id="new-tree" hidden>Start a new tree</button></p>
+        </form>
+      </section>
+
+      <section id="screen-records" aria-labelledby="h-records" hidden>
+        <h2 id="h-records" tabindex="-1">Records</h2>
+        <ol id="records-list" class="records"></ol>
+      </section>
+
+      <section id="screen-credits" aria-labelledby="h-credits" hidden>
+        <h2 id="h-credits" tabindex="-1">Credits</h2>
+        <p id="credits-note"></p>
+        <ul id="credits-list"></ul>
+      </section>
+
+      <p id="error" role="alert" class="error"></p>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
